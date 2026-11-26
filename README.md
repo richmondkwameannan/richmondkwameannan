@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Instrument+Serif&weight=400&size=32&pause=1000&color=E10600&center=true&vCenter=true&width=600&lines=Richmond+Kwame+Annan;Cloud+Engineer;AWS+Certified;Building+Serverless+Systems" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=E10600&center=true&vCenter=true&width=600&lines=Richmond+Kwame+Annan;Cloud+Engineer;AWS+Certified;Building+Serverless+Systems" alt="Typing SVG" />
   
   <p>AWS Certified Cloud Practitioner · Accra, Ghana</p>
   
@@ -48,5 +48,5 @@ I build serverless systems that fail quietly, retry cleanly, and cost almost not
 
 ### 📈 GitHub Stats
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=richmondkwameannan&show_icons=true&theme=dark&bg_color=0f0f11&title_color=e10600&icon_color=e10600&text_color=ececee&border_color=232831" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=richmondkwameannan&show_icons=true&hide_title=true&hide_rank=true&hide_border=true&bg_color=0f0f11&title_color=e10600&icon_color=e10600&text_color=a3a4aa" alt="GitHub Stats" />
 </div>
