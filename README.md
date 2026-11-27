@@ -9,9 +9,9 @@
   <a href="http://my-visitor-counter-bucket.s3-website-us-east-1.amazonaws.com/#">
     <img src="https://img.shields.io/badge/Live_Portfolio-0D1117?style=for-the-badge&logo=amazonaws&logoColor=E10600" alt="Portfolio" />
   </a>
-  <a href="[https://www.credly.com/badges/203eb8ea-6361-497c-9c2c-27ad26d260ef/public_url">
-    <img src="https://img.shields.io/badge/AWS_Certified-Cloud_Practitioner-0D1117?style=for-the-badge&logo=amazon-aws&logoColor=FF9900" alt="AWS Certified" />
-  </a>
+ <a href="https://www.credly.com/badges/203eb8ea-6361-497c-9c2c-27ad26d260ef/public_url">
+  <img src="https://img.shields.io/badge/AWS_Certified-Cloud_Practitioner-0D1117?style=for-the-badge&logo=amazon-aws&logoColor=FF9900" alt="AWS Certified" />
+</a>
 </div>
 
 <br>
