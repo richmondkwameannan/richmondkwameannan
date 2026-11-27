@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" width="100%" height="auto">
+  <defs>
+    <!-- Deep space gradient -->
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#05080e" />
+      <stop offset="50%" stop-color="#0a1224" />
+      <stop offset="100%" stop-color="#120a1c" />
+    </linearGradient>
+    
+    <!-- Red accent glow -->
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#e10600" stop-opacity="0.15" />
+      <stop offset="100%" stop-color="#e10600" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Subtle grid pattern -->
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-opacity="0.03" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <!-- Background layers -->
+  <rect width="100%" height="100%" fill="url(#bg)" />
+  <rect width="100%" height="100%" fill="url(#grid)" />
+  <rect width="100%" height="100%" fill="url(#glow)" />
+
+  <!-- Orbit rings (abstract cloud) -->
+  <g stroke="#ffffff" stroke-opacity="0.08" fill="none" stroke-width="1">
+    <circle cx="500" cy="150" r="220" />
+    <circle cx="500" cy="150" r="180" stroke-dasharray="4 8" />
+    <ellipse cx="500" cy="150" rx="300" ry="60" transform="rotate(-15 500 150)" />
+  </g>
+
+  <!-- Nodes (representing infrastructure) -->
+  <g fill="#0a1224" stroke="#e10600" stroke-width="2">
+    <circle cx="280" cy="150" r="6" />
+    <circle cx="720" cy="150" r="6" />
+    <circle cx="500" cy="40" r="4" stroke-opacity="0.6" />
+    <circle cx="500" cy="260" r="4" stroke-opacity="0.6" />
+  </g>
+
+  <!-- Typography -->
+  <text x="500" y="140" font-family="system-ui, -apple-system, sans-serif" font-size="42" font-weight="700" fill="#ffffff" text-anchor="middle" letter-spacing="2">
+    RICHMOND KWAME ANNAN
+  </text>
+  
+  <text x="500" y="180" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="500" fill="#e10600" text-anchor="middle" letter-spacing="4">
+    CLOUD ENGINEER · AWS CERTIFIED
+  </text>
+
+  <!-- Subtitle -->
+  <text x="500" y="230" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#a3a4aa" text-anchor="middle" letter-spacing="1">
+    BUILDING RESILIENT SERVERLESS SYSTEMS
+  </text>
+</svg>
