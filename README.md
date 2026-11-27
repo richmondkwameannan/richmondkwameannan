@@ -1,8 +1,8 @@
 <div align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=E10600&center=true&vCenter=true&width=600&lines=Richmond+Kwame+Annan;Cloud+Engineer;AWS+Certified;Building+Serverless+Systems" alt="Typing SVG" />
-  
-  <p>AWS Certified Cloud Practitioner · Accra, Ghana</p>
-  
+  <br>
+  <p><em>AWS Certified Cloud Practitioner · Accra, Ghana</em></p>
+
   <a href="https://linkedin.com/in/richmond-kwame-annan">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
@@ -31,12 +31,12 @@ I build serverless systems that fail quietly, retry cleanly, and cost almost not
 ### 🚀 Featured Projects
 <table>
   <tr>
-    <td width="50%">
+    <td width="50%" valign="top">
       <h3>Tenancy Ledger</h3>
       <p>Multi-tenant SaaS backend on AWS CDK (TypeScript). Single-table DynamoDB supporting 10+ access patterns at single-digit ms latency, zero-trust RBAC via Cognito + API Gateway custom authorizers.</p>
       <a href="https://github.com/richmondkwameannan/tenancy-ledger">View Repo →</a>
     </td>
-    <td width="50%">
+    <td width="50%" valign="top">
       <h3>AWS Cloud Capstone</h3>
       <p>Highly available multi-tier web app. CloudFront + OAC delivers assets from a private S3 bucket over 100% HTTPS. GitHub Actions pipeline cut EC2 deployment lead time by 75%.</p>
       <a href="https://github.com/richmondkwameannan/Cloud-cicd-lab-project">View Repo →</a>
