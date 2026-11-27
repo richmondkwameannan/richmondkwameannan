@@ -1,52 +1,66 @@
 <div align="center">
   <img src="./hero.svg" alt="Richmond Kwame Annan - Cloud Engineer" width="100%" />
 
-  <p><em>AWS Certified Cloud Practitioner · Accra, Ghana</em></p>
+  <br><br>
 
   <a href="https://linkedin.com/in/richmond-kwame-annan">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" />
   </a>
   <a href="http://my-visitor-counter-bucket.s3-website-us-east-1.amazonaws.com/#">
-    <img src="https://img.shields.io/badge/Portfolio-E10600?style=flat-square&logo=amazonaws&logoColor=white" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/Live_Portfolio-0D1117?style=for-the-badge&logo=amazonaws&logoColor=E10600" alt="Portfolio" />
+  </a>
+  <a href="https://www.credly.com/">
+    <img src="https://img.shields.io/badge/AWS_Certified-Cloud_Practitioner-0D1117?style=for-the-badge&logo=amazon-aws&logoColor=FF9900" alt="AWS Certified" />
   </a>
 </div>
 
 <br>
 
-### 👋 About Me
-I build serverless systems that fail quietly, retry cleanly, and cost almost nothing. My background in Materials Engineering gave me a foundation in diagnostics and root-cause analysis, which I now apply to cloud infrastructure.
+### `01` // SYSTEM PROFILE
+> *"I build serverless systems that fail quietly, retry cleanly, and cost almost nothing."*
 
-### 🛠️ Tech Stack
-<div align="left">
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white" alt="AWS" />
-  <img src="https://img.shields.io/badge/Lambda-FF9900?style=for-the-badge&logo=awslambda&logoColor=white" alt="Lambda" />
-  <img src="https://img.shields.io/badge/DynamoDB-4053D6?style=for-the-badge&logo=amazondynamodb&logoColor=white" alt="DynamoDB" />
-  <img src="https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white" alt="Terraform" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
-</div>
+* 📍 **Location:** Accra, Ghana
+* 🔬 **Background:** Materials Engineering → Cloud Infrastructure (applying physical failure diagnostics & root-cause analysis to distributed systems)
+* ⚡ **Focus:** Event-driven architectures, Infrastructure as Code (IaC), and zero-trust cloud security
 
 <br>
 
-### 🚀 Featured Projects
+### `02` // CLOUD & DEVOPS ARSENAL
+
+| Domain | Technologies |
+| :--- | :--- |
+| **Cloud & Serverless** | ![AWS](https://img.shields.io/badge/AWS-161B22?style=flat-square&logo=amazon-aws&logoColor=FF9900) ![Lambda](https://img.shields.io/badge/Lambda-161B22?style=flat-square&logo=awslambda&logoColor=FF9900) ![DynamoDB](https://img.shields.io/badge/DynamoDB-161B22?style=flat-square&logo=amazondynamodb&logoColor=4053D6) ![API Gateway](https://img.shields.io/badge/API_Gateway-161B22?style=flat-square&logo=amazonapigateway&logoColor=FF4F8B) ![CloudFront](https://img.shields.io/badge/CloudFront-161B22?style=flat-square&logo=amazonaws&logoColor=8C4FFF) ![Cognito](https://img.shields.io/badge/Cognito-161B22?style=flat-square&logo=amazonaws&logoColor=DD344C) |
+| **IaC & Automation** | ![Terraform](https://img.shields.io/badge/Terraform-161B22?style=flat-square&logo=terraform&logoColor=7B42BC) ![AWS CDK](https://img.shields.io/badge/AWS_CDK-161B22?style=flat-square&logo=amazonaws&logoColor=FF9900) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-161B22?style=flat-square&logo=githubactions&logoColor=2088FF) |
+| **Code & OS** | ![Python](https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=3776AB) ![TypeScript](https://img.shields.io/badge/TypeScript-161B22?style=flat-square&logo=typescript&logoColor=3178C6) ![Linux](https://img.shields.io/badge/Linux-161B22?style=flat-square&logo=linux&logoColor=FCC624) ![Bash](https://img.shields.io/badge/Bash-161B22?style=flat-square&logo=gnubash&logoColor=4EAA25) |
+
+<br>
+
+### `03` // FEATURED ARCHITECTURE
+
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>Tenancy Ledger</h3>
-      <p>Multi-tenant SaaS backend on AWS CDK (TypeScript). Single-table DynamoDB supporting 10+ access patterns at single-digit ms latency, zero-trust RBAC via Cognito + API Gateway custom authorizers.</p>
-      <a href="https://github.com/richmondkwameannan/tenancy-ledger">View Repo →</a>
+      <h4>🏗️ Tenancy Ledger</h4>
+      <p><strong>Multi-Tenant SaaS Backend</strong></p>
+      <p>Engineered a single-table DynamoDB schema supporting 10+ access patterns at single-digit millisecond latency. Enforced zero-trust RBAC via Cognito and custom API Gateway authorizers.</p>
+      <p><code>AWS CDK</code> <code>TypeScript</code> <code>DynamoDB</code> <code>Cognito</code></p>
+      <a href="https://github.com/richmondkwameannan/tenancy-ledger"><strong>Explore Architecture →</strong></a>
     </td>
     <td width="50%" valign="top">
-      <h3>AWS Cloud Capstone</h3>
-      <p>Highly available multi-tier web app. CloudFront + OAC delivers assets from a private S3 bucket over 100% HTTPS. GitHub Actions pipeline cut EC2 deployment lead time by 75%.</p>
-      <a href="https://github.com/richmondkwameannan/Cloud-cicd-lab-project">View Repo →</a>
+      <h4>🚀 AWS Cloud Capstone</h4>
+      <p><strong>HA Multi-Tier Web Infrastructure</strong></p>
+      <p>Architected secure content delivery using CloudFront + Origin Access Control (OAC) over a private S3 origin with 100% HTTPS enforcement. Automated CI/CD via GitHub Actions, cutting EC2 deployment lead time by <strong>75%</strong>.</p>
+      <p><code>CloudFront</code> <code>S3 OAC</code> <code>EC2</code> <code>GitHub Actions</code></p>
+      <a href="https://github.com/richmondkwameannan/Cloud-cicd-lab-project"><strong>Explore Architecture →</strong></a>
     </td>
   </tr>
 </table>
 
 <br>
 
-### 📈 GitHub Stats
+### `04` // TELEMETRY & METRICS
+
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=richmondkwameannan&show_icons=true&hide_title=true&hide_rank=true&hide_border=true&bg_color=0f0f11&title_color=e10600&icon_color=e10600&text_color=a3a4aa" alt="GitHub Stats" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=richmondkwameannan&show_icons=true&hide_title=true&hide_rank=true&hide_border=true&bg_color=0d1117&title_color=e10600&icon_color=e10600&text_color=c9d1d9" alt="GitHub Stats" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=richmondkwameannan&layout=compact&hide_title=true&hide_border=true&bg_color=0d1117&title_color=e10600&text_color=c9d1d9" alt="Top Languages" />
 </div>
